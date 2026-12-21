@@ -1,0 +1,6 @@
+{
+  "name": "ESP-IDF",
+  "image": "espressif/idf:v5.5",
+  "customizations": { "vscode": { "extensions": ["espressif.esp-idf-extension"] } },
+  "postCreateCommand": "echo 'Run: . /opt/esp/idf/export.sh && idf.py set-target esp32s3 && idf.py build && cd build && python -m esptool --chip esp32s3 merge_bin -o merged.bin @flash_args'"
+}
